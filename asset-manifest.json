@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ProductCard-Component/static/css/main.42f7d787.css",
+    "main.js": "/ProductCard-Component/static/js/main.99da912c.js",
+    "static/js/453.53d06508.chunk.js": "/ProductCard-Component/static/js/453.53d06508.chunk.js",
+    "index.html": "/ProductCard-Component/index.html",
+    "main.42f7d787.css.map": "/ProductCard-Component/static/css/main.42f7d787.css.map",
+    "main.99da912c.js.map": "/ProductCard-Component/static/js/main.99da912c.js.map",
+    "453.53d06508.chunk.js.map": "/ProductCard-Component/static/js/453.53d06508.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.42f7d787.css",
+    "static/js/main.99da912c.js"
+  ]
+}
